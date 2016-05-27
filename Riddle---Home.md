@@ -1,3 +1,28 @@
 Welcome to the riddle wiki!
 
 Riddle : An app to play your favorite quiz.
+
+Home Screen : It has a list of all the available categories. 
+![Home Screen](images/1.png)
+
+To start any quiz, choose a category. 
+
+Puzzle Start Page
+![Start Page](images/2.png)
+Click on "Start Quiz" to start quiz.
+
+Questions : You will see questions one at a time. To see the next question you will have to answer the current question. You can't go back to previous question without exiting the quiz. You can complete the quiz and start over again.
+![Question ](images/3.png)
+![Question ](images/4.png)
+![Question ](images/3-1.png)
+Press on "Next Question" to see the next question.
+
+Score Page : Once you complete the quiz. You can see the fonal score with the correct answer of all the quiz question and your respective answer.
+![Score Page ](images/5.png)
+
+
+
+
+
+
+
