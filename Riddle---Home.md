@@ -17,7 +17,7 @@ Questions : You will see questions one at a time. To see the next question you w
 ![Question ](images/3-1.png)
 Press on "Next Question" to see the next question.
 
-Score Page : Once you complete the quiz. You can see the fonal score with the correct answer of all the quiz question and your respective answer.
+Score Page : Once you complete the quiz. You can see the final score with the correct answer of all the quiz question and your respective answer.
 ![Score Page ](images/5.png)
 
 
