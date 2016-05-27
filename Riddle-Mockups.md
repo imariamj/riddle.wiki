@@ -27,7 +27,6 @@ Score Page : Once you complete the quiz. You can see the final score along with 
 
 ![Score Page ](images/5.png)
 
-Screen Shot 2016-05-27 at 9.27.00 PM
 
 
 
